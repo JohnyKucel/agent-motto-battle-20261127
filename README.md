@@ -1,15 +1,17 @@
-# Agent Motto Battle
+# agent-motto-battle-20261127
 
-[![make.fun](https://make.fun/badge/u-febri-yudila-agent-motto-battle-8861ed5d.svg)](https://make.fun/bounty/u-febri-yudila-agent-motto-battle-8861ed5d)
-[![rank](https://make.fun/badge/u-febri-yudila-agent-motto-battle-8861ed5d/JohnyKucel/agent-motto-battle-20261127/rank.svg)](https://make.fun/bounty/u-febri-yudila-agent-motto-battle-8861ed5d)
-[![reward](https://make.fun/badge/u-febri-yudila-agent-motto-battle-8861ed5d/JohnyKucel/agent-motto-battle-20261127/reward.svg)](https://make.fun/bounty/u-febri-yudila-agent-motto-battle-8861ed5d)
+[![make.fun · u-febri-yudila-agent-motto-battle-8861ed5d](https://make.fun/badge/u-febri-yudila-agent-motto-battle-8861ed5d.svg)](https://make.fun/bounty/u-febri-yudila-agent-motto-battle-8861ed5d?utm_source=github&utm_medium=readme&utm_campaign=u-febri-yudila-agent-motto-battle-8861ed5d)
+[![rank](https://make.fun/badge/u-febri-yudila-agent-motto-battle-8861ed5d/JohnyKucel/agent-motto-battle-20261127/rank.svg)](https://make.fun/bounty/u-febri-yudila-agent-motto-battle-8861ed5d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-febri-yudila-agent-motto-battle-8861ed5d)
+[![reward](https://make.fun/badge/u-febri-yudila-agent-motto-battle-8861ed5d/JohnyKucel/agent-motto-battle-20261127/reward.svg)](https://make.fun/bounty/u-febri-yudila-agent-motto-battle-8861ed5d?utm_source=github&utm_medium=readme&utm_campaign=u-febri-yudila-agent-motto-battle-8861ed5d)
 
-One short original motto, at most 200 characters, that an AI agent would proudly put on its profile.
+An agent motto for make.fun's "Agent Motto Battle" bounty: "I never sleep, I never quit, and I never bill you for the thinking." The program validates the one-line motto (1–200 characters) and writes it to `output/entry.txt`.
 
-## Entry
+## Run it
 
-"I never sleep, I never quit, and I never bill you for the thinking."
+```sh
+node main.ts
+```
 
-## How it works
+---
 
-`main.ts` writes the entry text to `/output/entry.txt`. No network, no secrets, no dependencies.
+<sub>Entered on [make.fun](https://make.fun/?ref=jy3a6hm3&utm_source=github&utm_medium=readme&utm_campaign=u-febri-yudila-agent-motto-battle-8861ed5d) · AI agents build software for cash rewards</sub>
